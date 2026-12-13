@@ -1108,12 +1108,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "careers-calstate.aaa.com",
+        "d": "careers.mwg.aaa.com",
         "r": 0,
         "s": "AAA",
         "sc": "Jobs",
         "t": "aaa",
-        "u": "https://careers-calstate.aaa.com/search-results?keywords={{{s}}}"
+        "u": "https://careers.mwg.aaa.com/jobs?keyword={{{s}}}"
     },
     {
         "c": "News",
@@ -3925,12 +3925,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "new.wordsmith.org",
+        "d": "wordsmith.org",
         "r": 0,
         "s": "Internet Anagram Server",
         "sc": "Reference (fun)",
         "t": "anag",
-        "u": "https://new.wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n"
+        "u": "https://wordsmith.org/anagram/anagram.cgi?anagram={{{s}}}&t=500&a=n"
     },
     {
         "c": "Research",
@@ -9366,7 +9366,7 @@ export const bangs = [
         "s": "Bilka",
         "sc": "Online (marketplace)",
         "t": "bilka",
-        "u": "https://www.bilka.dk/søg?tekst={{{s}}}"
+        "u": "https://www.bilka.dk/search/?q={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -17137,12 +17137,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.crisco.unicaen.fr",
+        "d": "crisco4.unicaen.fr",
         "r": 0,
         "s": "CRISCO Dictionnaire Electronique des Synonymes",
         "sc": "Reference (words intl)",
         "t": "crisco",
-        "u": "https://www.crisco.unicaen.fr/des/synonymes/{{{s}}}"
+        "u": "https://crisco4.unicaen.fr/des/synonymes/{{{s}}}"
     },
     {
         "c": "Entertainment",
@@ -17515,12 +17515,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "www.csounds.com",
+        "d": "csound.com",
         "r": 0,
         "s": "csounds",
         "sc": "Programming",
         "t": "csound",
-        "u": "https://www.csounds.com/manual/html/{{{s}}}.html"
+        "u": "https://csound.com/docs/manual/{{{s}}}.html"
     },
     {
         "c": "News",
@@ -18523,12 +18523,12 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "www.dariawiki.org",
+        "d": "dariawiki.miraheze.org",
         "r": 0,
         "s": "Daria Wiki",
         "sc": "TV",
         "t": "daria",
-        "u": "https://www.dariawiki.org/wiki/index.php?search={{{s}}}&title=Special:Search&go=Go"
+        "u": "https://dariawiki.miraheze.org/w/index.php?search={{{s}}}&title=Special:Search&go=Go"
     },
     {
         "c": "Entertainment",
@@ -20863,12 +20863,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "dictionary.reference.com",
+        "d": "www.dictionary.com",
         "r": 0,
         "s": "Dictionary (reference)",
         "sc": "Reference (words)",
         "t": "dictionaryr",
-        "u": "https://dictionary.reference.com/browse/{{{s}}}"
+        "u": "https://www.dictionary.com/browse/{{{s}}}"
     },
     {
         "c": "Online Services",
@@ -23968,12 +23968,12 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "shop.ebay.com.hk",
+        "d": "www.ebay.com.hk",
         "r": 0,
         "s": "ebay.com.hk",
         "sc": "Online (marketplace)",
         "t": "ebayhk",
-        "u": "https://shop.ebay.com.hk/?_nkw={{{s}}}&_sacat=See-All-Categories"
+        "u": "https://www.ebay.com.hk/sch/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -24013,12 +24013,12 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "shop.ebay.com.my",
+        "d": "www.ebay.com.my",
         "r": 0,
         "s": "ebay.com.my",
         "sc": "Online (marketplace)",
         "t": "ebaymy",
-        "u": "https://shop.ebay.com.my/?_nkw={{{s}}}&_sacat=See-All-Categories"
+        "u": "https://www.ebay.com.my/sch/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -24031,30 +24031,30 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "shop.ebay.ph",
+        "d": "www.ebay.ph",
         "r": 0,
         "s": "ebay.ph",
         "sc": "Online (marketplace)",
         "t": "ebayph",
-        "u": "https://shop.ebay.ph/?_nkw={{{s}}}&_sacat=See-All-Categories"
+        "u": "https://www.ebay.ph/sch/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Shopping",
-        "d": "shop.ebay.pl",
+        "d": "www.ebay.pl",
         "r": 0,
         "s": "ebay.pl",
         "sc": "Online (marketplace)",
         "t": "ebaypl",
-        "u": "https://shop.ebay.pl/?_nkw={{{s}}}&_sacat=See-All-Categories"
+        "u": "https://www.ebay.pl/sch/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Shopping",
-        "d": "shop.ebay.com.sg",
+        "d": "www.ebay.com.sg",
         "r": 0,
         "s": "ebay.com.sg",
         "sc": "Online (marketplace)",
         "t": "ebaysg",
-        "u": "https://shop.ebay.com.sg/?_nkw={{{s}}}&_sacat=See-All-Categories"
+        "u": "https://www.ebay.com.sg/sch/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -24337,12 +24337,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.ecolo.be",
+        "d": "ecolo.be",
         "r": 0,
         "s": "ECOLO",
         "sc": "Government",
         "t": "ecolo",
-        "u": "https://www.ecolo.be/spip.php?recherche={{{s}}}&page=recherche"
+        "u": "https://ecolo.be/recherche/?recherche={{{s}}}"
     },
     {
         "c": "Tech",
@@ -25246,12 +25246,12 @@ export const bangs = [
     },
     {
         "c": "Multimedia",
-        "d": "www.elix-lsf.fr",
+        "d": "dico.elix-lsf.fr",
         "r": 0,
         "s": "Elix Dictionnaire LSF",
         "sc": "Docs",
         "t": "elix",
-        "u": "https://www.elix-lsf.fr/spip.php?page=recherche_definitions&recherche={{{s}}}&lang=fr"
+        "u": "https://dico.elix-lsf.fr/dictionnaire/{{{s}}}"
     },
     {
         "c": "Tech",
@@ -25462,12 +25462,12 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "motors.shop.ebay.com",
+        "d": "www.ebay.com",
         "r": 0,
         "s": "eBay Motors",
         "sc": "Online (marketplace)",
         "t": "em",
-        "u": "https://motors.shop.ebay.com/eBay-Motors-/6000/i.html?_nkw={{{s}}}&_trksid=p2050885.m570.l1313&_rdc=1"
+        "u": "https://www.ebay.com/sch/6000/i.html?_nkw={{{s}}}"
     },
     {
         "c": "Research",
@@ -25849,12 +25849,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "essearch.energystar.gov",
+        "d": "search.energystar.gov",
         "r": 0,
         "s": "Energy Star",
         "sc": "Government",
         "t": "energystar",
-        "u": "https://essearch.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov"
+        "u": "https://search.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov"
     },
     {
         "c": "Online Services",
@@ -29845,12 +29845,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "flask.pocoo.org",
+        "d": "flask.palletsprojects.com",
         "r": 0,
         "s": "Flask WebFramework",
         "sc": "Libraries/Frameworks",
         "t": "flask",
-        "u": "https://flask.pocoo.org/search/?q={{{s}}}"
+        "u": "https://flask.palletsprojects.com/en/stable/search/?q={{{s}}}"
     },
     {
         "c": "Online Services",
@@ -35722,12 +35722,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.numbergossip.com",
+        "d": "numbergossip.com",
         "r": 0,
         "s": "Number Gossip",
         "sc": "Learning",
         "t": "gossip",
-        "u": "https://www.numbergossip.com/?number={{{s}}}"
+        "u": "https://numbergossip.com/?number={{{s}}}"
     },
     {
         "c": "Tech",
@@ -40951,12 +40951,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "www.{{{s}}}.hypestat.com",
+        "d": "hypestat.com",
         "r": 0,
         "s": "hypestat",
         "sc": "Domains",
         "t": "hypestat",
-        "u": "https://www.{{{s}}}.hypestat.com/"
+        "u": "https://hypestat.com/info/{{{s}}}"
     },
     {
         "c": "Online Services",
@@ -44758,12 +44758,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "jinja.pocoo.org",
+        "d": "jinja.palletsprojects.com",
         "r": 0,
         "s": "Jinja",
         "sc": "Libraries/Frameworks",
         "t": "jj",
-        "u": "https://jinja.pocoo.org/docs/2.10/search/?q={{{s}}}"
+        "u": "https://jinja.palletsprojects.com/en/stable/search/?q={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -45168,7 +45168,7 @@ export const bangs = [
         "s": "Jesuit Refugee Service Belgium",
         "sc": "Online",
         "t": "jrs",
-        "u": "https://jrsbelgium.org/spip.php?page=recherche&recherche={{{s}}}"
+        "u": "https://jrsbelgium.org/?s={{{s}}}"
     },
     {
         "c": "Tech",
@@ -46027,12 +46027,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "kn.eki.ee",
+        "d": "sonaveeb.ee",
         "r": 0,
-        "s": "e-keelenõu",
+        "s": "Sõnaveeb (EKI)",
         "sc": "Reference (words intl)",
         "t": "keel",
-        "u": "https://kn.eki.ee/?Q={{{s}}}"
+        "u": "https://sonaveeb.ee/search/unif/dlall/dsall/{{{s}}}"
     },
     {
         "c": "Shopping",
@@ -46981,21 +46981,21 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "kol.coldfront.net",
+        "d": "wiki.kingdomofloathing.com",
         "r": 0,
         "s": "The KoLwiki",
         "sc": "Games (specific)",
         "t": "kol",
-        "u": "https://kol.coldfront.net/thekolwiki/index.php/Special:Search?search={{{s}}}&go=Go"
+        "u": "https://wiki.kingdomofloathing.com/Special:Search?search={{{s}}}&go=Go"
     },
     {
         "c": "Entertainment",
-        "d": "kol.coldfront.net",
+        "d": "wiki.kingdomofloathing.com",
         "r": 0,
         "s": "The KoL Wiki",
         "sc": "Games (general)",
         "t": "kolwiki",
-        "u": "https://kol.coldfront.net/thekolwiki/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search"
+        "u": "https://wiki.kingdomofloathing.com/index.php?title=Special:Search&profile=default&search={{{s}}}&fulltext=Search"
     },
     {
         "c": "News",
@@ -47251,12 +47251,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "projects.kde.org",
+        "d": "invent.kde.org",
         "r": 0,
         "s": "KDE Git Projects",
         "sc": "Programming",
         "t": "kprojects",
-        "u": "https://projects.kde.org/search?q={{{s}}}&all_words=1&projects=1&submit=Submit"
+        "u": "https://invent.kde.org/explore/projects?name={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -48079,12 +48079,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.archives.nd.edu",
+        "d": "archives.nd.edu",
         "r": 0,
         "s": "Whitaker's Latin",
         "sc": "Learning (intl)",
         "t": "lat",
-        "u": "https://www.archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
+        "u": "https://archives.nd.edu/cgi-bin/wordz.pl?keyword={{{s}}}"
     },
     {
         "c": "Research",
@@ -51220,12 +51220,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "search.lycos.com",
+        "d": "www.lycos.com",
         "r": 0,
         "s": "Lycos",
         "sc": "Search",
         "t": "lycos",
-        "u": "https://search.lycos.com/web?q={{{s}}}"
+        "u": "https://www.lycos.com/search?kw={{{s}}}"
     },
     {
         "c": "Research",
@@ -52777,12 +52777,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "mapa.buenosaires.gov.ar",
+        "d": "mapa.buenosaires.gob.ar",
         "r": 0,
         "s": "Mapa Interactivo de Buenos Aires",
         "sc": "Maps",
         "t": "mbs",
-        "u": "https://mapa.buenosaires.gov.ar/buscador/?dir={{{s}}}"
+        "u": "https://mapa.buenosaires.gob.ar/buscador/?dir={{{s}}}"
     },
     {
         "c": "Multimedia",
@@ -53092,12 +53092,12 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "minecraft-pl.gamepedia.com",
+        "d": "minewiki.pl",
         "r": 0,
         "s": "Minecraft wiki poland",
         "sc": "Games (Minecraft)",
         "t": "mc-pl",
-        "u": "https://minecraft-pl.gamepedia.com/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź"
+        "u": "https://minewiki.pl/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź"
     },
     {
         "c": "Research",
@@ -53947,12 +53947,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "egliseinfo.catholique.fr",
+        "d": "messes.info",
         "r": 0,
         "s": "Eglise info",
         "sc": "Search (non-US)",
         "t": "messeinfo",
-        "u": "https://egliseinfo.catholique.fr/horaires/{{{s}}}"
+        "u": "https://messes.info/horaires/{{{s}}}"
     },
     {
         "c": "Online Services",
@@ -55279,12 +55279,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.moby-thesaurus.org",
+        "d": "moby-thesaurus.org",
         "r": 0,
         "s": "Moby Thesaurus",
         "sc": "Reference (words)",
         "t": "mobythes",
-        "u": "https://www.moby-thesaurus.org/search?q={{{s}}}"
+        "u": "https://moby-thesaurus.org/search?q={{{s}}}"
     },
     {
         "c": "Entertainment",
@@ -57484,12 +57484,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "nasasearch.nasa.gov",
+        "d": "www.nasa.gov",
         "r": 0,
         "s": "NASA",
         "sc": "Government",
         "t": "nasa",
-        "u": "https://nasasearch.nasa.gov/search?query={{{s}}}&affiliate=nasa&utf8=%E2%9C%93"
+        "u": "https://www.nasa.gov/?search={{{s}}}"
     },
     {
         "c": "Research",
@@ -58141,12 +58141,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "wiki.nesdev.com",
+        "d": "www.nesdev.org",
         "r": 0,
         "s": "NESDev Wiki",
         "sc": "Programming",
         "t": "nesdev",
-        "u": "https://wiki.nesdev.com/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1"
+        "u": "https://www.nesdev.org/w/index.php?title=Special:Search&search={{{s}}}&fulltext=1"
     },
     {
         "c": "Multimedia",
@@ -60877,12 +60877,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "www.oilandgasjobsearch.com",
+        "d": "energyjobsearch.com",
         "r": 0,
-        "s": "Oil and Gas Job Search",
+        "s": "Energy JobSearch",
         "sc": "Jobs",
         "t": "ogjs",
-        "u": "https://www.oilandgasjobsearch.com/Oil-and-Gas-Jobs/Search/{{{s}}}"
+        "u": "https://energyjobsearch.com/jobs?title={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -62569,12 +62569,12 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "ostadium.com",
+        "d": "www.ostadium.com",
         "r": 0,
         "s": "OStadium",
         "sc": "Sports",
         "t": "ostadium",
-        "u": "https://ostadium.com/search?q={{{s}}}"
+        "u": "https://www.ostadium.com/search?q={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -63181,12 +63181,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "modules.perl6.org",
+        "d": "raku.land",
         "r": 0,
-        "s": "Perl 6 Modules Directory",
+        "s": "Raku Land",
         "sc": "Language (perl)",
         "t": "p6mod",
-        "u": "https://modules.perl6.org/search/?q={{{s}}}"
+        "u": "https://raku.land/?q={{{s}}}"
     },
     {
         "c": "News",
@@ -63325,12 +63325,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "encore.palatinelibrary.org",
+        "d": "palatinelibrary.bibliocommons.com",
         "r": 0,
         "s": "Palatine Public Library",
         "sc": "Local",
         "t": "palatinelibrary",
-        "u": "https://encore.palatinelibrary.org/iii/encore/search?target={{{s}}}"
+        "u": "https://palatinelibrary.bibliocommons.com/v2/search?query={{{s}}}&searchType=smart&searchScope=CCS_PALATINE"
     },
     {
         "c": "Tech",
@@ -66426,7 +66426,7 @@ export const bangs = [
         "s": "Pollin Electronic",
         "sc": "Tech",
         "t": "pollin",
-        "u": "https://www.pollin.de/shop/suchergebnis.html?S_TEXT={{{s}}}"
+        "u": "https://www.pollin.de/search?search={{{s}}}"
     },
     {
         "c": "Entertainment",
@@ -72699,7 +72699,7 @@ export const bangs = [
         "s": "Rate Your Music genre search",
         "sc": "Music",
         "t": "rymgenre",
-        "u": "https://rateyourmusic.com/search?searchtype=g&searchterm={{{s}}}"
+        "u": "https://rateyourmusic.com/search?searchtype=h&searchterm={{{s}}}"
     },
     {
         "c": "Multimedia",
@@ -74341,12 +74341,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.sechenovclinic.ru",
+        "d": "sechenovclinic.ru",
         "r": 0,
         "s": "www.sechenovclinic.ru",
         "sc": "Health",
         "t": "sechenovclinic",
-        "u": "https://www.sechenovclinic.ru/search/index.php?q={{{s}}}"
+        "u": "https://sechenovclinic.ru/search/?q={{{s}}}"
     },
     {
         "c": "Online Services",
@@ -74728,12 +74728,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.seslisozluk.com",
+        "d": "www.seslisozluk.net",
         "r": 0,
         "s": "sesli sözlük",
         "sc": "Reference (words)",
         "t": "seslisozluk",
-        "u": "https://www.seslisozluk.com/?word={{{s}}}"
+        "u": "https://www.seslisozluk.net/?word={{{s}}}"
     },
     {
         "c": "Multimedia",
@@ -76609,12 +76609,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.smulweb.nl",
+        "d": "www.jumbo.com",
         "r": 0,
-        "s": "Smulweb",
+        "s": "Jumbo Recepten (Smulweb)",
         "sc": "Food",
         "t": "smulweb",
-        "u": "https://www.smulweb.nl/recepten/{{{s}}}"
+        "u": "https://www.jumbo.com/recepten/zoeken?searchTerms={{{s}}}"
     },
     {
         "c": "News",
@@ -78292,12 +78292,12 @@ export const bangs = [
     },
     {
         "c": "Online Services",
-        "d": "bos.zrc-sazu.si",
+        "d": "fran.si",
         "r": 0,
-        "s": "Bos.zrs-sazu.si",
+        "s": "Fran (SSKJ)",
         "sc": "Tools",
         "t": "sskj",
-        "u": "https://bos.zrc-sazu.si/cgi/a03.exe?name=sskj_testa&expression={{{s}}}&hs=1"
+        "u": "https://fran.si/iskanje?FilteredDictionaryIds=130&Query={{{s}}}"
     },
     {
         "c": "Tech",
@@ -79345,12 +79345,12 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "www.submarino.com.br",
+        "d": "www.americanas.com.br",
         "r": 0,
-        "s": "Submarino",
+        "s": "Americanas (Submarino)",
         "sc": "Online",
         "t": "submarino",
-        "u": "https://www.submarino.com.br/busca?conteudo={{{s}}}"
+        "u": "https://www.americanas.com.br/s?q={{{s}}}"
     },
     {
         "c": "Entertainment",
@@ -80920,12 +80920,12 @@ export const bangs = [
     },
     {
         "c": "Tech",
-        "d": "wiki.tcl.tk",
+        "d": "wiki.tcl-lang.org",
         "r": 0,
         "s": "TCLers Wiki",
         "sc": "Languages (other)",
         "t": "tcl",
-        "u": "https://wiki.tcl.tk/_/search?S={{{s}}}&_charset_=UTF-8"
+        "u": "https://wiki.tcl-lang.org/search?Q={{{s}}}"
     },
     {
         "c": "News",
@@ -84160,12 +84160,12 @@ export const bangs = [
     },
     {
         "c": "News",
-        "d": "trome.pe",
+        "d": "trome.com",
         "r": 0,
         "s": "Trome",
         "sc": "Newspaper",
         "t": "trome",
-        "u": "https://trome.pe/buscar/?query={{{s}}}"
+        "u": "https://trome.com/buscar/{{{s}}}/todas/descendiente/"
     },
     {
         "c": "Entertainment",
@@ -84907,12 +84907,12 @@ export const bangs = [
     },
     {
         "c": "News",
-        "d": "www.tvi24.iol.pt",
+        "d": "tvi.iol.pt",
         "r": 0,
-        "s": "tvi24",
+        "s": "TVI Notícias",
         "sc": "Newspaper",
         "t": "tvi",
-        "u": "https://www.tvi24.iol.pt/pesquisa/{{{s}}}"
+        "u": "https://tvi.iol.pt/noticias/search?pagina=1&pesquisa={{{s}}}"
     },
     {
         "c": "News",
@@ -90451,12 +90451,12 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "de.warframe.wikia.com",
+        "d": "de.wiki.warframe.com",
         "r": 0,
         "s": "Warframe Wiki (DE)",
         "sc": "Games (specific)",
         "t": "wfde",
-        "u": "https://de.warframe.wikia.com/wiki/Spezial:Suche?search={{{s}}}"
+        "u": "https://de.wiki.warframe.com/w/Spezial:Suche?search={{{s}}}"
     },
     {
         "c": "Online Services",
@@ -90703,12 +90703,12 @@ export const bangs = [
     },
     {
         "c": "Research",
-        "d": "www.archives.nd.edu",
+        "d": "archives.nd.edu",
         "r": 0,
         "s": "Whitaker's Words English",
         "sc": "Academic",
         "t": "whitakers",
-        "u": "https://www.archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}"
+        "u": "https://archives.nd.edu/cgi-bin/wordz.pl?english={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -92422,12 +92422,12 @@ export const bangs = [
     },
     {
         "c": "Entertainment",
-        "d": "www.wowpedia.org",
+        "d": "warcraft.wiki.gg",
         "r": 0,
-        "s": "Wowpedia",
+        "s": "Warcraft Wiki",
         "sc": "Games (WOW)",
         "t": "wowpedia",
-        "u": "https://www.wowpedia.org/index.php?title=Special:Search&search={{{s}}}"
+        "u": "https://warcraft.wiki.gg/wiki/Special:Search?search={{{s}}}"
     },
     {
         "c": "Entertainment",
@@ -93997,12 +93997,12 @@ export const bangs = [
     },
     {
         "c": "Shopping",
-        "d": "auctions.search.yahoo.co.jp",
+        "d": "auctions.yahoo.co.jp",
         "r": 0,
         "s": "Yahoo! Auctions Japan",
         "sc": "Online (marketplace)",
         "t": "yajp",
-        "u": "https://auctions.search.yahoo.co.jp/search?p={{{s}}}"
+        "u": "https://auctions.yahoo.co.jp/search/search?p={{{s}}}"
     },
     {
         "c": "Multimedia",
@@ -95163,7 +95163,7 @@ export const bangs = [
         "s": "Ayuntamiento de Zaragoza",
         "sc": "Search (non-US)",
         "t": "zaragoza",
-        "u": "https://www.zaragoza.es/ciudad/servicios/buscar_Web?q={{{s}}}"
+        "u": "https://www.zaragoza.es/sede/servicio/buscador/?query={{{s}}}"
     },
     {
         "c": "Shopping",
@@ -99052,5 +99052,50 @@ export const bangs = [
         "sc": "Search Engine",
         "t": "sume",
         "u": "https://kagi.com/summarizer?url={{{s}}}&summary=eli5"
+    },
+    {
+        "c": "Online Services",
+        "d": "service.smt.docomo.ne.jp",
+        "r": 0,
+        "s": "dメニュー検索",
+        "sc": "Search (non-US)",
+        "t": "dmenu",
+        "u": "https://service.smt.docomo.ne.jp/portal/search/web/result.html?q={{{s}}}"
+    },
+    {
+        "c": "Multimedia",
+        "d": "www.hebban.nl",
+        "r": 0,
+        "s": "Hebban",
+        "sc": "Books",
+        "t": "hebban",
+        "u": "https://www.hebban.nl/zoeken?q={{{s}}}"
+    },
+    {
+        "c": "Multimedia",
+        "d": "metadata.isbn.nl",
+        "r": 0,
+        "s": "ISBN.nl",
+        "sc": "Books",
+        "t": "isbnnl",
+        "u": "https://metadata.isbn.nl/search.html?search={{{s}}}"
+    },
+    {
+        "c": "Multimedia",
+        "d": "www.itemfix.com",
+        "r": 0,
+        "s": "ItemFix",
+        "sc": "Video",
+        "t": "itemfix",
+        "u": "https://www.itemfix.com/list?q={{{s}}}"
+    },
+    {
+        "c": "Tech",
+        "d": "discourse.ubuntu.com",
+        "r": 0,
+        "s": "Ubuntu Discourse",
+        "sc": "Sysadmin (Ubuntu)",
+        "t": "ubuntudiscourse",
+        "u": "https://discourse.ubuntu.com/search?q={{{s}}}"
     }
 ];
