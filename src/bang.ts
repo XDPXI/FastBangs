@@ -18447,7 +18447,7 @@ export const bangs = [
         "s": "Danbooru",
         "sc": "Images",
         "t": "danbooru",
-        "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe"
+        "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+is:sfw"
     },
     {
         "c": "Shopping",
@@ -48120,7 +48120,7 @@ export const bangs = [
         "s": "Legal Information Institute",
         "sc": "Law",
         "t": "law",
-        "u": "https://www.law.cornell.edu/search/site/{{{s}}}"
+        "u": "https://www.law.cornell.edu/search/searchResultsForm.html?query={{{s}}}"
     },
     {
         "c": "Research",
