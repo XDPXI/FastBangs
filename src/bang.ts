@@ -18447,7 +18447,7 @@ export const bangs = [
         "s": "Danbooru",
         "sc": "Images",
         "t": "danbooru",
-        "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe"
+        "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+is:sfw"
     },
     {
         "c": "Shopping",
@@ -48120,7 +48120,7 @@ export const bangs = [
         "s": "Legal Information Institute",
         "sc": "Law",
         "t": "law",
-        "u": "https://www.law.cornell.edu/search/site/{{{s}}}"
+        "u": "https://www.law.cornell.edu/search/searchResultsForm.html?query={{{s}}}"
     },
     {
         "c": "Research",
@@ -92559,7 +92559,7 @@ export const bangs = [
         "c": "News",
         "d": "szukaj.wp.pl",
         "r": 0,
-        "s": "Wirtualn Polska",
+        "s": "Wirtualna Polska",
         "sc": "Online",
         "t": "wppl",
         "u": "https://szukaj.wp.pl/szukaj.html?q={{{s}}}"
@@ -99097,5 +99097,23 @@ export const bangs = [
         "sc": "Sysadmin (Ubuntu)",
         "t": "ubuntudiscourse",
         "u": "https://discourse.ubuntu.com/search?q={{{s}}}"
+    },
+    {
+        "c": "Tech",
+        "d": "nanexplorer.com",
+        "r": 0,
+        "s": "Nanexplorer",
+        "sc": "Cryptocurrency",
+        "t": "xno",
+        "u": "https://nanexplorer.com/nano/account/{{{s}}}"
+    },
+    {
+        "c": "Tech",
+        "d": "learn.microsoft.com",
+        "r": 0,
+        "s": "Windows API Documentation",
+        "sc": "Programming",
+        "t": "winapi",
+        "u": "https://learn.microsoft.com/en-us/search/?scope=Desktop&category=Documentation&terms={{{s}}}"
     }
 ];
